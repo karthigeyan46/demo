@@ -1,0 +1,31 @@
+.navbar {
+  background: linear-gradient(90deg, #020024, #093079, #00d4ff);
+  padding: 1rem 2.5rem;
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid rgba(0, 255, 247, 0.6);
+  box-shadow: 0 0 25px rgba(0, 255, 247, 0.4);
+}
+
+.navbar ul {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  position: relative;
+  padding: 6px 12px;
+  transition: 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #00fff7;
+  text-shadow: 0 0 12px #00fff7;
+}
+
